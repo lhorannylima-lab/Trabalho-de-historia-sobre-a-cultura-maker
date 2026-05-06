@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cultura Maker</title>
+    <link rel="stylesheet" href="css/style.css/style.css">
+</head>
+<body>
+
+<h1>CULTURA MAKER</h1>
+
+<div class="search-box">
+    <input type="text" id="pesquisa" placeholder="Pesquise aqui">
+    <button onclick="buscar()">🔍</button>
+</div>
+
+<div id="respostas"></div>
+
+<!-- Lâmpada -->
+<div class="lampada" onclick="toggleMenu()">💡</div>
+
+<!-- Menu extra -->
+<div id="menu-extra">
+    <h3>Funções Maker</h3>
+    <button onclick="iniciarJogo()">🎮 Jogo da Memória</button>
+    <button onclick="fecharJogo()">❌ Fechar</button>
+
+    <div id="jogo-container">
+        <p>Pontos: <span id="pontos">0</span></p>
+        <div id="jogo" class="game"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
